@@ -31,13 +31,13 @@ Nmap/
 │
 ├── app.py
 ├── function/
-│      ├── get_device_details.py
-│      ├── get_network_ip.py
-│      ├── init.py
-│      ├── port_scanning.py
-│      ├── send_ping.py
-│      ├── service_detection.py
-│      └── validate_ip.py
+│   ├── get_device_details.py
+│   ├── get_network_ip.py
+│   ├── init.py
+│   ├── port_scanning.py
+│   ├── send_ping.py
+│   ├── service_detection.py
+│   └── validate_ip.py
 ├── README.md
 └── .gitignore
 ```
