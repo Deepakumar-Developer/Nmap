@@ -39,7 +39,7 @@ def get_mac(ip):
 
 def get_device_details(ip):
 
-    print("\n=" * 60)
+    print(f"\n{'=' * 60}")
     print(f"Device Information: {ip}")
     print("-" * 60)
 
