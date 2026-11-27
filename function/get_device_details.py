@@ -39,8 +39,9 @@ def get_mac(ip):
 
 def get_device_details(ip):
 
-    print(f"\nDevice Information: {ip}")
-    print("-" * 40)
+    print("\n=" * 60)
+    print(f"Device Information: {ip}")
+    print("-" * 60)
 
     hostname = get_hostname(ip)
     mac = get_mac(ip)
